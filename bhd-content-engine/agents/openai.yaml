@@ -1,0 +1,4 @@
+interface:
+  display_name: "BHD Content Engine"
+  short_description: "Vietnam-first content strategy and production workflow"
+  default_prompt: "Use $bhd-content-engine to turn this brief into a channel-ready, evidence-aware content plan and draft."
